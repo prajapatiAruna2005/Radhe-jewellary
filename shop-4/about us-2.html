@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Radhe Jewellery</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{ 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom right, #fff5f8, #fce4ec);
+            color: #333;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+        @keyframes fadeIn { 
+            0%{opacity:0;transform:translateY(30px);} 
+            100%{opacity:1;transform:translateY(0);} 
+        }
+
+        header {
+            background: linear-gradient(to right, #d8b5ff, #fcf0ff);
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        .logo {
+            width: 70px;
+            height: 70px;
+            margin-right: 15px;
+            border-radius: 50%;
+            border:2px solid #fff;
+        }
+        .logo-text {
+            font-size: 30px;
+            font-weight: bold;
+            background: linear-gradient(to right, #6a0dad, #b46ff0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 17px;
+            transition:0.3s;
+        }
+        nav a:hover {
+            color: #6a0dad;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+        .about-section h2 {
+            font-size: 42px;
+            color: #6a0dad;
+            margin-bottom: 20px;
+            text-shadow:1px 1px 3px rgba(0,0,0,0.1);
+        }
+        .about-section p {
+            font-size: 18px;
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        .feature-box {
+            background: white;
+            border-radius: 15px;
+            padding: 30px 20px;
+            margin: 15px;
+            width: 260px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s ease-in-out;
+        }
+        .feature-box:hover {
+            transform: translateY(-8px);
+            box-shadow:0 8px 20px rgba(0,0,0,0.2);
+        }
+        .feature-box i {
+            font-size: 40px;
+            color: #6a0dad;
+            margin-bottom: 15px;
+        }
+        .feature-box h3 {
+            color: #6a0dad;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        .feature-box p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* CTA Button */
+        .cta-btn {
+            display:inline-block;
+            margin-top:40px;
+            padding:12px 30px;
+            font-size:18px;
+            background:#6a0dad;
+            color:#fff;
+            text-decoration:none;
+            border-radius:25px;
+            transition:0.3s;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+        .cta-btn:hover {
+            background:#4b0a8a;
+            box-shadow:0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            background: #6a0dad;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="C:\Users\hp\Desktop\paro\jwellery photos\logo.png" class="logo" alt="Radhe Jewellery Logo">
+        <div class="logo-text">RADHE JEWELLERY</div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="file:///C:/Users/hp/Desktop/WDP%20PROJECTS/shop-4/index.html">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="about-section">
+    <h2>About Radhe Jewellery</h2>
+    <p>At Radhe Jewellery, every piece we create is more than just jewellery – it’s a symbol of love, tradition, and elegance. 
+       With years of craftsmanship and a passion for unique designs, we bring you timeless creations that make your moments sparkle.</p>
+    <p>From bridal sets to custom-made jewellery, our mission is to create pieces that you’ll cherish for a lifetime.</p>
+
+    <div class="features">
+        <div class="feature-box">
+            <i class="fas fa-gem"></i>
+            <h3>Custom Designs</h3>
+            <p>Personalized jewellery crafted exactly how you envision it.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Lifetime Warranty</h3>
+            <p>Enjoy lifetime warranty on our exclusive collections.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-spray-can-sparkles"></i>
+            <h3>Free Services</h3>
+            <p>Complimentary cleaning and polishing for everlasting shine.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fas fa-headset"></i>
+            <h3>Expert Consultation</h3>
+            <p>Book online or in-store consultations with our experts.</p>
+        </div>
+    </div>
+
+    <a href="#contact" class="cta-btn">Book a Consultation</a>
+</section>
+
+<footer>
+    <p>&copy; 2025 RADHE Jewellery | All Rights Reserved<
